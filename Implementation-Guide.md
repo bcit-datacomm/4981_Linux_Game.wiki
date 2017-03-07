@@ -146,25 +146,25 @@ doThing(); //GOOD
 - When possible, apply the DRY concept: Don't Repeat Yourself
 
 ```
-//BAD - the getX() method is repeatedly called when it is not necessary
+//BAD - the complicatedMethod() method is repeatedly called when it is not necessary
 for (;;) {
-    const int& x = getX();
-    const int& x2 = getX() + 1;
-    const int& x3 = getX() + x + 7;
+    int x = complicatedMethod();
+    int y = complicatedMethod() + 1;
+    int z = complicatedMethod() + x * 2 + 7;
 }
 ```
 
 ```
 //GOOD
 for (;;) {
-    const int& x = getX();
-    const int& x2 = x + 1;
-    const int& x3 = x + x + 7;
+    int x = complicatedMethod();
+    int y = x + 1;
+    int z = x + x + 7;
 }
 ```
 
 - Only make repeated calls as above when the value has changed and the original variable has not been updated.
-
+- While a simple call such as a getter will almost always be optimized out it is usually better to make the optimization explicit.
 ```
 for (;;) {
     int x = getX();
