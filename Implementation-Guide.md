@@ -5,6 +5,9 @@
 - Defaults for class members should be initialized in the constructor
 - Use member initializers over assignment as much as possible
 - Abstract classes should declare all the methods required for members the child will inherit
+- Public members indicate a design flaw and should not be accessed directly
+- When a public member is accessed directly, it removes helpful abstractions that prevent issues when the internal structure of the class is modified 
+- For an example of simple getters and setters see [this.](https://github.com/bcit-datacomm/4981_Linux_Game/wiki/Implementation-Guide/_edit#getters-and-setters)
 
 ### Pointer usage
 - Use smart pointers and references whenever possible. 
@@ -76,6 +79,7 @@ private:
 };
 ```
 
+### Getters and Setters
 - Definitions of simple <sup>1</sup> ctors, dtors, getters, and setters should be defined inside header for clarity.
  - If a simple<sup>1</sup> method is not implemented in the header, consider declaring it inline.
 
