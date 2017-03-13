@@ -7,7 +7,7 @@
 - Abstract classes should declare all the methods required for members the child will inherit
 - Public members indicate a design flaw and should not be accessed directly
 - When a public member is accessed directly, it removes helpful abstractions that prevent issues when the internal structure of the class is modified 
-- For an example of simple getters and setters see [this.](https://github.com/bcit-datacomm/4981_Linux_Game/wiki/Implementation-Guide/_edit#getters-and-setters)
+- For an example of simple getters and setters see [this.](https://github.com/bcit-datacomm/4981_Linux_Game/wiki/Implementation-Guide/#getters-and-setters)
 
 ### Pointer usage
 - Use smart pointers and references whenever possible. 
