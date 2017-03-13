@@ -99,10 +99,10 @@ switch (i) {
     -if your line goes to 105 and is annoying to break into multiple lines then thats ok
     -if its easy to make multi lines break it up
 - for very large or unclear parameter list breakups you can have the closing parentheses on a new line
-- where it is clear where the parameter list ends the closing parentheses can be on the final line
-- for function parameter lists you do NOT need to line up space for space with the first argument
-- the indent level must at least be two indentation levels(2 x 4spaces)
-    but additional levels can be added to make code more readable
+- where it is clear where the parameter list ends the closing parentheses should be on the final line
+- for function parameter lists you do **NOT** need to line up space for space with the first argument
+- the indent level is two indentation levels(2 x 4spaces) which is one more than the level of
+the code inside the function
 
 ```
 //very simple function with lots of args
