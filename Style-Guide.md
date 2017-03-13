@@ -107,11 +107,12 @@ switch (i) {
 ```
 //very simple function with lots of args
 void foobar(int someIntForSomeReason,
-            struct serveraddr_in *listenSocketTCP, 
-            Style whoKnowsWhatAStyleIsDoingHere, 
-            int abc, 
-            int def, 
-            int hig) {
+        struct serveraddr_in *listenSocketTCP, 
+        Style whoKnowsWhatAStyleIsDoingHere, 
+        int abc, 
+        int def, 
+        int hig) {
+    //note that the args are one level further indented than the code
 
 //a large function param list with multiple teirs(unlikely to happen)
 std::swap(
