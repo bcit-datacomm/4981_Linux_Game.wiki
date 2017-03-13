@@ -9,6 +9,11 @@
 - All source and header files should have a newline at the end of the file
     This is mostly for compatibility reasons
 
+## Variable naming
+---
+- All variables should be named using camelCase.
+- Hungarian notation is strictly forbidden ex. btnSelect, boolIsPlaced, etc...
+
 ## Objects and Structs
 ---
 - start with a capital letter
