@@ -6,6 +6,8 @@
 - for c source files use the extension .c
 - for c++ header files as well as c header files use .h
     note: this is to maintain backwards consistancy with c as some c++ headers may be used in c
+- All source and header files should have a newline at the end of the file
+    This is mostly for compatibility reasons
 
 ## Objects and Structs
 ---
