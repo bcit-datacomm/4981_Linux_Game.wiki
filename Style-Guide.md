@@ -13,6 +13,8 @@
 ---
 - All variables should be named using camelCase.
 - Hungarian notation is strictly forbidden ex. btnSelect, boolIsPlaced, etc...
+- Private variables should not include an underscore such as `size_t currentVal_` or `int _prime` this is
+from C style scoping before there were objects to denote private and as such it isn't needed when objects have actual private tags
 
 ## Objects and Structs
 ---
