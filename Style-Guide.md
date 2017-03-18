@@ -145,6 +145,19 @@ plugBoard = Arrays.stream(keyValue[1].split("#"))
 
 ## Comments
 ---
+**EY: addition made on Mar 17th:**
+- Block style comments with author, date, and description of the function are now required 
+``` 
+    /**
+     * Date: Mar. 17, 2017
+     * Author: Bob Foo Bar
+     * Function Interface: void insertCharacter(Character & character)
+     * Description: 
+     * Adds a character to the character map. 
+     */
+```
+
+
 - quick notes saying what you did can be single line comments
 
 ```
