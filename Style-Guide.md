@@ -151,7 +151,7 @@ plugBoard = Arrays.stream(keyValue[1].split("#"))
     /**
      * Date: Mar. 17, 2017
      * Author: Bob Foo Bar
-     * Function Interface: void insertCharacter(Character & character)
+     * Function Interface: void insertCharacter(Character &character)
      * Description: 
      * Adds a character to the character map. 
      */
