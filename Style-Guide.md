@@ -15,17 +15,15 @@
 - Hungarian notation is strictly forbidden ex. btnSelect, boolIsPlaced, etc...
 - Private variables should not include an underscore such as `size_t currentVal_` or `int _prime` this is
 from C style scoping before there were objects to denote private and as such it isn't needed when objects have actual private tags
+- Reference types should be declared as `Marine& m` as opposed to `Marine &m`
+- Pointer types should be declared as `Marine *m` as opposed to `Marine* m`
+- At no pointer should pointers or references be declared as `Marine * m`
 
 ## Objects and Structs
 ---
 - start with a capital letter
-- decending visibility ie public then protected then private
+- descending visibility ie public then protected then private
 - visibility same level as the struct or class keyword
-- set defaults in the headers in the ctors specifically, dont do it in the member list
-- use member initializers as much as possible, its a waste of memory and time to not
-- abstract parent classes should still provid the ctors to initialize the variables that the child is inheriting at a minimum
-- use smartpointers where you can and references even more so but if you _need_ to make a new object manually, make sure it is being deleted later and verify that it is actually needed.
-- ctor and dtor should be the first two functions in the class or struct when they exist
 
 ```
 struct Bla {
