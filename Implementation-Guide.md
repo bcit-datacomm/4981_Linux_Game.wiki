@@ -198,6 +198,8 @@ int& getReference() {
 }
 ```
 
+- Do not use std::endl as it flushes the buffer as well as printing a newline. This makes it much slower than simply printing a newline char
+
 ## Casts
 
 - Prefer C++ casts over C-style casts as they are more explicit and prevent unintended casting issues
