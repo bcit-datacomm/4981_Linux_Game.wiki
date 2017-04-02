@@ -60,7 +60,14 @@ Bla::Bla(int xVal):x(xVal){
 all major IDEs support pressing tab but writing 4 spaces
 
 If for some reason you have found that there are tabs in you're code and you need to replace a lot of them here
-is a quick replacement. Run this in the root of the repo **`find src/ -type f -exec sed -i 's/\t/    /g' {} +`**
+is a quick replacement. 
+
+Run this in the root of the repo 
+**
+```
+find src/ -type f -exec sed -i 's/\t/    /g' {} +
+```
+**
 
     
 ```
